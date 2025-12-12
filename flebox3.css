@@ -1,0 +1,17 @@
+body {
+    min-height: 800px;/*el tamaño de la caja del body*/
+    border: 8px solid black;
+    display: flex;/* esto sirve para que el cuerpo se vuelva mas flexible*/
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    font-size: 20pt;
+}
